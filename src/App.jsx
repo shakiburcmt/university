@@ -19,7 +19,7 @@ const CACHE_STORAGE_KEY = 'gachon_univ_2027_1_admission_session_v1';
 
 const STUDENT_RECORD = {
   applicationNo: '2027110482',
-  applicantName: 'Ekabbor Sumon',
+  applicantName: 'Md. Rakibul Hasan Robin',
   degree: 'Master of Business Administration',
   degreeKr: '경영학석사 (MBA)',
   programme: 'Global Business (MBA)',
@@ -480,7 +480,7 @@ export default function GachonAdmissionPortal() {
                   onClick={handlePrint}
                   className="px-3.5 py-2 sm:py-1.5 text-xs font-semibold rounded-lg bg-slate-100 hover:bg-slate-200 active:scale-[0.98] text-slate-700 border border-slate-300 transition-all duration-200 cursor-pointer touch-manipulation text-center"
                 >
-                  Print Invoice (인쇄)
+                  Print Result (인쇄)
                 </button>
                 <button
                   type="button"
