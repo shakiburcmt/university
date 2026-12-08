@@ -25,7 +25,7 @@ const STUDENT_RECORD = {
   programme: 'Global Business (MBA)',
   programmeKr: '글로벌경영학과 (Global Business Track)',
   admissionStatus: 'ADMITTED',
-  admissionStatusKr: '최종합격 (Final Admission)',
+  // admissionStatusKr: '최종합격 (Final Admission)',
   semester: 'Spring 2027',
   semesterKr: '2027학년도 전기 (1학기)',
   university: 'Gachon University',
@@ -289,7 +289,7 @@ export default function GachonAdmissionPortal() {
                   admittedStudent ? 'bg-emerald-500 animate-pulse' : 'bg-blue-600'
                 }`}
               />
-              {admittedStudent ? 'Session Cached (세션 유지중)' : '2027 Spring Intake'}
+              {admittedStudent ? '(세션 유지중)' : '2027 Spring Intake'}
             </span>
           </div>
         </div>
@@ -470,7 +470,7 @@ export default function GachonAdmissionPortal() {
                 </span>
                 <span className="hidden sm:inline text-slate-400">|</span>
                 <span className="text-emerald-700 font-medium">
-                  ✓ Verified &amp; Cached
+                  ✓ Verified
                 </span>
               </div>
 
@@ -480,14 +480,14 @@ export default function GachonAdmissionPortal() {
                   onClick={handlePrint}
                   className="px-3.5 py-2 sm:py-1.5 text-xs font-semibold rounded-lg bg-slate-100 hover:bg-slate-200 active:scale-[0.98] text-slate-700 border border-slate-300 transition-all duration-200 cursor-pointer touch-manipulation text-center"
                 >
-                  Print Notice (인쇄)
+                  Print Invoice (인쇄)
                 </button>
                 <button
                   type="button"
                   onClick={handleLogoutReset}
                   className="px-3.5 py-2 sm:py-1.5 text-xs font-semibold rounded-lg bg-[#00468C] hover:bg-[#003266] active:scale-[0.98] text-white transition-all duration-200 cursor-pointer touch-manipulation text-center"
                 >
-                  Log Out / Reset (로그아웃)
+                  Log Out (로그아웃)
                 </button>
               </div>
             </div>
@@ -600,7 +600,7 @@ export default function GachonAdmissionPortal() {
                         Admission Status <span className="text-[11px] sm:text-xs font-normal">(합격구분)</span>
                       </dt>
                       <dd className="sm:col-span-2 font-extrabold text-emerald-700">
-                        {admittedStudent.admissionStatus} ({admittedStudent.admissionStatusKr})
+                        {admittedStudent.admissionStatus}
                       </dd>
                     </div>
 
@@ -641,9 +641,9 @@ export default function GachonAdmissionPortal() {
                 {/* Official President / Dean Sign-off */}
                 <div className="mt-7 sm:mt-8 pt-4 flex flex-col sm:flex-row items-center justify-between gap-5 relative z-10">
                   <div className="text-xs text-slate-500 text-center sm:text-left">
-                    <p>Date of Issue: {admittedStudent.issueDate}</p>
+                    <p>Date of Issue: 08.12.2026</p>
                     <p className="font-mono text-[11px] text-slate-400 mt-0.5 break-all">
-                      Verification URL: gachon.ac.kr/gsb/verify/{admittedStudent.applicationNo}
+                      Admitted Roll: 2027110482
                     </p>
                   </div>
 
