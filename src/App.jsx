@@ -19,7 +19,7 @@ const CACHE_STORAGE_KEY = 'gachon_univ_2027_1_admission_session_v1';
 
 const STUDENT_RECORD = {
   applicationNo: '2027110482',
-  applicantName: 'Ekabbor',
+  applicantName: 'Ekabbor Sumon',
   degree: 'Master of Business Administration',
   degreeKr: '경영학석사 (MBA)',
   programme: 'Global Business (MBA)',
